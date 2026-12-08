@@ -1,8 +1,13 @@
-# The Agent's Dungeon
+# [The Agent's Dungeon](https://urlizt.github.io/dungeon-agent/)
 
 A mobile-first, browser-based learning game about keeping AI agents safe. This
 prototype uses plain HTML, CSS, and JavaScript; it has no build step, backend,
 account, or personal-information requirement.
+
+## Prototype & Landing page
+Open [Landing Page with instructions](https://urlizt.github.io/dungeon-agent/)
+
+Open [Prototype Live on Github Pages](https://urlizt.github.io/dungeon-agent/play.html)
 
 ## Run locally
 
